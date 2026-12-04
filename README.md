@@ -132,14 +132,8 @@ const joseph = {
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#43](https://github.com/standing-order-labs/standing-order/pull/43) in [standing-order-labs/standing-order](https://github.com/standing-order-labs/standing-order)
-2. ⬆️ Pushed to [soroban-forge-labs/soroban-forge](https://github.com/soroban-forge-labs/soroban-forge)
-3. 🎉 Merged PR [#2245](https://github.com/obajecollinsmicheal-cmd/smile4money/pull/2245) in [obajecollinsmicheal-cmd/smile4money](https://github.com/obajecollinsmicheal-cmd/smile4money)
-4. 💪 Opened PR [#43](https://github.com/standing-order-labs/standing-order/pull/43) in [standing-order-labs/standing-order](https://github.com/standing-order-labs/standing-order)
-5. ⬆️ Pushed to [soroban-forge-labs/soroban-lens](https://github.com/soroban-forge-labs/soroban-lens)
-6. 🎉 Merged PR [#817](https://github.com/KCEE0901/trustchain-escrow/pull/817) in [KCEE0901/trustchain-escrow](https://github.com/KCEE0901/trustchain-escrow)
-7. 🎉 Merged PR [#552](https://github.com/Arbiter-xyz/arbiter-app/pull/552) in [Arbiter-xyz/arbiter-app](https://github.com/Arbiter-xyz/arbiter-app)
-8. 🎉 Merged PR [#176](https://github.com/SorobanTags/STfrontend/pull/176) in [SorobanTags/STfrontend](https://github.com/SorobanTags/STfrontend)
+1. ❗ Opened issue [#172](https://github.com/soroban-forge-labs/soroban-gauge/issues/172) in [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
+2. ❗ Opened issue [#171](https://github.com/soroban-forge-labs/soroban-gauge/issues/171) in [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
 <!--END_SECTION:activity-->
 
 ---
