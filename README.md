@@ -132,8 +132,9 @@ const joseph = {
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#172](https://github.com/soroban-forge-labs/soroban-gauge/issues/172) in [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
-2. ❗ Opened issue [#171](https://github.com/soroban-forge-labs/soroban-gauge/issues/171) in [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
+1. ⬆️ Pushed to [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
+2. ❗ Opened issue [#172](https://github.com/soroban-forge-labs/soroban-gauge/issues/172) in [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
+3. ❗ Opened issue [#171](https://github.com/soroban-forge-labs/soroban-gauge/issues/171) in [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
 <!--END_SECTION:activity-->
 
 ---
