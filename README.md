@@ -132,9 +132,12 @@ const joseph = {
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ Pushed to [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
-2. ❗ Opened issue [#172](https://github.com/soroban-forge-labs/soroban-gauge/issues/172) in [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
-3. ❗ Opened issue [#171](https://github.com/soroban-forge-labs/soroban-gauge/issues/171) in [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
+1. 💪 Opened PR [#282](https://github.com/sorocon-labs/sorocron/pull/282) in [sorocon-labs/sorocron](https://github.com/sorocon-labs/sorocron)
+2. 💪 Opened PR [#277](https://github.com/sorocon-labs/sorocron/pull/277) in [sorocon-labs/sorocron](https://github.com/sorocon-labs/sorocron)
+3. 💪 Opened PR [#86](https://github.com/sorocon-labs/sorometer/pull/86) in [sorocon-labs/sorometer](https://github.com/sorocon-labs/sorometer)
+4. 💪 Opened PR [#85](https://github.com/sorocon-labs/sorometer/pull/85) in [sorocon-labs/sorometer](https://github.com/sorocon-labs/sorometer)
+5. ⬆️ Pushed to [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
+6. ❗ Opened issue [#172](https://github.com/soroban-forge-labs/soroban-gauge/issues/172) in [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
 <!--END_SECTION:activity-->
 
 ---
