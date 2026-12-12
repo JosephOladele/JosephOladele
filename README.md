@@ -132,14 +132,14 @@ const joseph = {
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#68](https://github.com/soroban-meter-labs/soroban-meter/pull/68) in [soroban-meter-labs/soroban-meter](https://github.com/soroban-meter-labs/soroban-meter)
-2. 🎉 Merged PR [#67](https://github.com/soroban-meter-labs/soroban-meter/pull/67) in [soroban-meter-labs/soroban-meter](https://github.com/soroban-meter-labs/soroban-meter)
-3. 💪 Opened PR [#68](https://github.com/soroban-meter-labs/soroban-meter/pull/68) in [soroban-meter-labs/soroban-meter](https://github.com/soroban-meter-labs/soroban-meter)
-4. 💪 Opened PR [#67](https://github.com/soroban-meter-labs/soroban-meter/pull/67) in [soroban-meter-labs/soroban-meter](https://github.com/soroban-meter-labs/soroban-meter)
-5. ⬆️ Pushed to [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
-6. 🎉 Merged PR [#86](https://github.com/sorocon-labs/sorometer/pull/86) in [sorocon-labs/sorometer](https://github.com/sorocon-labs/sorometer)
-7. 🎉 Merged PR [#85](https://github.com/sorocon-labs/sorometer/pull/85) in [sorocon-labs/sorometer](https://github.com/sorocon-labs/sorometer)
-8. 🎉 Merged PR [#282](https://github.com/sorocon-labs/sorocron/pull/282) in [sorocon-labs/sorocron](https://github.com/sorocon-labs/sorocron)
+1. 🎉 Merged PR [#101](https://github.com/standing-order-labs/standing-order/pull/101) in [standing-order-labs/standing-order](https://github.com/standing-order-labs/standing-order)
+2. 💪 Opened PR [#101](https://github.com/standing-order-labs/standing-order/pull/101) in [standing-order-labs/standing-order](https://github.com/standing-order-labs/standing-order)
+3. 🎉 Merged PR [#68](https://github.com/soroban-meter-labs/soroban-meter/pull/68) in [soroban-meter-labs/soroban-meter](https://github.com/soroban-meter-labs/soroban-meter)
+4. 🎉 Merged PR [#67](https://github.com/soroban-meter-labs/soroban-meter/pull/67) in [soroban-meter-labs/soroban-meter](https://github.com/soroban-meter-labs/soroban-meter)
+5. 💪 Opened PR [#68](https://github.com/soroban-meter-labs/soroban-meter/pull/68) in [soroban-meter-labs/soroban-meter](https://github.com/soroban-meter-labs/soroban-meter)
+6. 💪 Opened PR [#67](https://github.com/soroban-meter-labs/soroban-meter/pull/67) in [soroban-meter-labs/soroban-meter](https://github.com/soroban-meter-labs/soroban-meter)
+7. ⬆️ Pushed to [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
+8. 🎉 Merged PR [#86](https://github.com/sorocon-labs/sorometer/pull/86) in [sorocon-labs/sorometer](https://github.com/sorocon-labs/sorometer)
 <!--END_SECTION:activity-->
 
 ---
