@@ -133,8 +133,6 @@ const joseph = {
 
 <!--START_SECTION:activity-->
 1. 💪 Opened PR [#417](https://github.com/PolarisQ-xyz/polaris-frontend/pull/417) in [PolarisQ-xyz/polaris-frontend](https://github.com/PolarisQ-xyz/polaris-frontend)
-2. 💪 Opened PR [#756](https://github.com/Stellar-songifi/Lyricsflip_server/pull/756) in [Stellar-songifi/Lyricsflip_server](https://github.com/Stellar-songifi/Lyricsflip_server)
-3. 💪 Opened PR [#718](https://github.com/Arbiter-xyz/arbiter-app/pull/718) in [Arbiter-xyz/arbiter-app](https://github.com/Arbiter-xyz/arbiter-app)
 <!--END_SECTION:activity-->
 
 ---
