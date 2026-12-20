@@ -132,7 +132,9 @@ const joseph = {
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#417](https://github.com/PolarisQ-xyz/polaris-frontend/pull/417) in [PolarisQ-xyz/polaris-frontend](https://github.com/PolarisQ-xyz/polaris-frontend)
+1. 💪 Opened PR [#233](https://github.com/standing-order-labs/standing-order/pull/233) in [standing-order-labs/standing-order](https://github.com/standing-order-labs/standing-order)
+2. 💪 Opened PR [#647](https://github.com/godwinishaku506-hub/stellar-CrowdPay--Blockchain/pull/647) in [godwinishaku506-hub/stellar-CrowdPay--Blockchain](https://github.com/godwinishaku506-hub/stellar-CrowdPay--Blockchain)
+3. 💪 Opened PR [#1023](https://github.com/RWA-ToolKit/stellar-rwa-api-docs/pull/1023) in [RWA-ToolKit/stellar-rwa-api-docs](https://github.com/RWA-ToolKit/stellar-rwa-api-docs)
 <!--END_SECTION:activity-->
 
 ---
