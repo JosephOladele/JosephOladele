@@ -132,12 +132,8 @@ const joseph = {
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#374](https://github.com/sorocon-labs/sorocron/pull/374) in [sorocon-labs/sorocron](https://github.com/sorocon-labs/sorocron)
-2. 💪 Opened PR [#374](https://github.com/sorocon-labs/sorocron/pull/374) in [sorocon-labs/sorocron](https://github.com/sorocon-labs/sorocron)
-3. 💪 Opened PR [#1212](https://github.com/SorobanGuard/Guard-CLI/pull/1212) in [SorobanGuard/Guard-CLI](https://github.com/SorobanGuard/Guard-CLI)
-4. 💪 Opened PR [#233](https://github.com/standing-order-labs/standing-order/pull/233) in [standing-order-labs/standing-order](https://github.com/standing-order-labs/standing-order)
-5. 💪 Opened PR [#647](https://github.com/godwinishaku506-hub/stellar-CrowdPay--Blockchain/pull/647) in [godwinishaku506-hub/stellar-CrowdPay--Blockchain](https://github.com/godwinishaku506-hub/stellar-CrowdPay--Blockchain)
-6. 💪 Opened PR [#1023](https://github.com/RWA-ToolKit/stellar-rwa-api-docs/pull/1023) in [RWA-ToolKit/stellar-rwa-api-docs](https://github.com/RWA-ToolKit/stellar-rwa-api-docs)
+1. 🎉 Merged PR [#575](https://github.com/soroban-forge-labs/soroban-lens/pull/575) in [soroban-forge-labs/soroban-lens](https://github.com/soroban-forge-labs/soroban-lens)
+2. 💪 Opened PR [#575](https://github.com/soroban-forge-labs/soroban-lens/pull/575) in [soroban-forge-labs/soroban-lens](https://github.com/soroban-forge-labs/soroban-lens)
 <!--END_SECTION:activity-->
 
 ---
