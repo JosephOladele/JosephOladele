@@ -132,8 +132,11 @@ const joseph = {
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#575](https://github.com/soroban-forge-labs/soroban-lens/pull/575) in [soroban-forge-labs/soroban-lens](https://github.com/soroban-forge-labs/soroban-lens)
-2. 💪 Opened PR [#575](https://github.com/soroban-forge-labs/soroban-lens/pull/575) in [soroban-forge-labs/soroban-lens](https://github.com/soroban-forge-labs/soroban-lens)
+1. ⬆️ Pushed to [soroban-forge-labs/soroban-forge](https://github.com/soroban-forge-labs/soroban-forge)
+2. 🎉 Merged PR [#576](https://github.com/soroban-forge-labs/soroban-lens/pull/576) in [soroban-forge-labs/soroban-lens](https://github.com/soroban-forge-labs/soroban-lens)
+3. 💪 Opened PR [#576](https://github.com/soroban-forge-labs/soroban-lens/pull/576) in [soroban-forge-labs/soroban-lens](https://github.com/soroban-forge-labs/soroban-lens)
+4. 🎉 Merged PR [#575](https://github.com/soroban-forge-labs/soroban-lens/pull/575) in [soroban-forge-labs/soroban-lens](https://github.com/soroban-forge-labs/soroban-lens)
+5. 💪 Opened PR [#575](https://github.com/soroban-forge-labs/soroban-lens/pull/575) in [soroban-forge-labs/soroban-lens](https://github.com/soroban-forge-labs/soroban-lens)
 <!--END_SECTION:activity-->
 
 ---
