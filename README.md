@@ -132,11 +132,14 @@ const joseph = {
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ Pushed to [soroban-forge-labs/soroban-forge](https://github.com/soroban-forge-labs/soroban-forge)
-2. 🎉 Merged PR [#576](https://github.com/soroban-forge-labs/soroban-lens/pull/576) in [soroban-forge-labs/soroban-lens](https://github.com/soroban-forge-labs/soroban-lens)
-3. 💪 Opened PR [#576](https://github.com/soroban-forge-labs/soroban-lens/pull/576) in [soroban-forge-labs/soroban-lens](https://github.com/soroban-forge-labs/soroban-lens)
-4. 🎉 Merged PR [#575](https://github.com/soroban-forge-labs/soroban-lens/pull/575) in [soroban-forge-labs/soroban-lens](https://github.com/soroban-forge-labs/soroban-lens)
-5. 💪 Opened PR [#575](https://github.com/soroban-forge-labs/soroban-lens/pull/575) in [soroban-forge-labs/soroban-lens](https://github.com/soroban-forge-labs/soroban-lens)
+1. ⬆️ Pushed to [soroban-forge-labs/soroban-lens](https://github.com/soroban-forge-labs/soroban-lens)
+2. ⬆️ Pushed to [soroban-forge-labs/soroban-forge](https://github.com/soroban-forge-labs/soroban-forge)
+3. 🎉 Merged PR [#1015](https://github.com/soroban-forge-labs/soroban-forge/pull/1015) in [soroban-forge-labs/soroban-forge](https://github.com/soroban-forge-labs/soroban-forge)
+4. 🎉 Merged PR [#1012](https://github.com/soroban-forge-labs/soroban-forge/pull/1012) in [soroban-forge-labs/soroban-forge](https://github.com/soroban-forge-labs/soroban-forge)
+5. 🎉 Merged PR [#1010](https://github.com/soroban-forge-labs/soroban-forge/pull/1010) in [soroban-forge-labs/soroban-forge](https://github.com/soroban-forge-labs/soroban-forge)
+6. 🎉 Merged PR [#1014](https://github.com/soroban-forge-labs/soroban-forge/pull/1014) in [soroban-forge-labs/soroban-forge](https://github.com/soroban-forge-labs/soroban-forge)
+7. 🎉 Merged PR [#1013](https://github.com/soroban-forge-labs/soroban-forge/pull/1013) in [soroban-forge-labs/soroban-forge](https://github.com/soroban-forge-labs/soroban-forge)
+8. 🎉 Merged PR [#1011](https://github.com/soroban-forge-labs/soroban-forge/pull/1011) in [soroban-forge-labs/soroban-forge](https://github.com/soroban-forge-labs/soroban-forge)
 <!--END_SECTION:activity-->
 
 ---
