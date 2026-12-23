@@ -132,14 +132,14 @@ const joseph = {
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#585](https://github.com/soroban-forge-labs/soroban-lens/pull/585) in [soroban-forge-labs/soroban-lens](https://github.com/soroban-forge-labs/soroban-lens)
-2. 🎉 Merged PR [#1021](https://github.com/soroban-forge-labs/soroban-forge/pull/1021) in [soroban-forge-labs/soroban-forge](https://github.com/soroban-forge-labs/soroban-forge)
-3. 🎉 Merged PR [#1022](https://github.com/soroban-forge-labs/soroban-forge/pull/1022) in [soroban-forge-labs/soroban-forge](https://github.com/soroban-forge-labs/soroban-forge)
-4. 🎉 Merged PR [#1023](https://github.com/soroban-forge-labs/soroban-forge/pull/1023) in [soroban-forge-labs/soroban-forge](https://github.com/soroban-forge-labs/soroban-forge)
-5. 🎉 Merged PR [#1019](https://github.com/soroban-forge-labs/soroban-forge/pull/1019) in [soroban-forge-labs/soroban-forge](https://github.com/soroban-forge-labs/soroban-forge)
-6. 🎉 Merged PR [#1024](https://github.com/soroban-forge-labs/soroban-forge/pull/1024) in [soroban-forge-labs/soroban-forge](https://github.com/soroban-forge-labs/soroban-forge)
-7. 🎉 Merged PR [#1026](https://github.com/soroban-forge-labs/soroban-forge/pull/1026) in [soroban-forge-labs/soroban-forge](https://github.com/soroban-forge-labs/soroban-forge)
-8. 🎉 Merged PR [#1025](https://github.com/soroban-forge-labs/soroban-forge/pull/1025) in [soroban-forge-labs/soroban-forge](https://github.com/soroban-forge-labs/soroban-forge)
+1. 🎉 Merged PR [#1027](https://github.com/soroban-forge-labs/soroban-forge/pull/1027) in [soroban-forge-labs/soroban-forge](https://github.com/soroban-forge-labs/soroban-forge)
+2. 🎉 Merged PR [#1031](https://github.com/soroban-forge-labs/soroban-forge/pull/1031) in [soroban-forge-labs/soroban-forge](https://github.com/soroban-forge-labs/soroban-forge)
+3. 🎉 Merged PR [#1030](https://github.com/soroban-forge-labs/soroban-forge/pull/1030) in [soroban-forge-labs/soroban-forge](https://github.com/soroban-forge-labs/soroban-forge)
+4. 🎉 Merged PR [#1028](https://github.com/soroban-forge-labs/soroban-forge/pull/1028) in [soroban-forge-labs/soroban-forge](https://github.com/soroban-forge-labs/soroban-forge)
+5. ⬆️ Pushed to [soroban-forge-labs/soroban-forge](https://github.com/soroban-forge-labs/soroban-forge)
+6. 🎉 Merged PR [#587](https://github.com/soroban-forge-labs/soroban-lens/pull/587) in [soroban-forge-labs/soroban-lens](https://github.com/soroban-forge-labs/soroban-lens)
+7. 💪 Opened PR [#587](https://github.com/soroban-forge-labs/soroban-lens/pull/587) in [soroban-forge-labs/soroban-lens](https://github.com/soroban-forge-labs/soroban-lens)
+8. 🎉 Merged PR [#585](https://github.com/soroban-forge-labs/soroban-lens/pull/585) in [soroban-forge-labs/soroban-lens](https://github.com/soroban-forge-labs/soroban-lens)
 <!--END_SECTION:activity-->
 
 ---
