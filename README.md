@@ -132,14 +132,14 @@ const joseph = {
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#198](https://github.com/soroban-forge-labs/soroban-gauge/pull/198) in [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
-2. 💪 Opened PR [#198](https://github.com/soroban-forge-labs/soroban-gauge/pull/198) in [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
-3. 🎉 Merged PR [#197](https://github.com/soroban-forge-labs/soroban-gauge/pull/197) in [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
-4. 💪 Opened PR [#197](https://github.com/soroban-forge-labs/soroban-gauge/pull/197) in [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
-5. 🎉 Merged PR [#196](https://github.com/soroban-forge-labs/soroban-gauge/pull/196) in [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
-6. 💪 Opened PR [#196](https://github.com/soroban-forge-labs/soroban-gauge/pull/196) in [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
-7. 🎉 Merged PR [#195](https://github.com/soroban-forge-labs/soroban-gauge/pull/195) in [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
-8. 💪 Opened PR [#195](https://github.com/soroban-forge-labs/soroban-gauge/pull/195) in [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
+1. ⬆️ Pushed to [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
+2. 🎉 Merged PR [#198](https://github.com/soroban-forge-labs/soroban-gauge/pull/198) in [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
+3. 💪 Opened PR [#198](https://github.com/soroban-forge-labs/soroban-gauge/pull/198) in [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
+4. 🎉 Merged PR [#197](https://github.com/soroban-forge-labs/soroban-gauge/pull/197) in [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
+5. 💪 Opened PR [#197](https://github.com/soroban-forge-labs/soroban-gauge/pull/197) in [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
+6. 🎉 Merged PR [#196](https://github.com/soroban-forge-labs/soroban-gauge/pull/196) in [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
+7. 💪 Opened PR [#196](https://github.com/soroban-forge-labs/soroban-gauge/pull/196) in [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
+8. 🎉 Merged PR [#195](https://github.com/soroban-forge-labs/soroban-gauge/pull/195) in [soroban-forge-labs/soroban-gauge](https://github.com/soroban-forge-labs/soroban-gauge)
 <!--END_SECTION:activity-->
 
 ---
