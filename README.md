@@ -132,14 +132,14 @@ const joseph = {
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#90](https://github.com/standing-order-labs/signbait/pull/90) in [standing-order-labs/signbait](https://github.com/standing-order-labs/signbait)
-2. 💪 Opened PR [#138](https://github.com/soroban-meter-labs/soroban-meter/pull/138) in [soroban-meter-labs/soroban-meter](https://github.com/soroban-meter-labs/soroban-meter)
-3. 💪 Opened PR [#71](https://github.com/sorograft-labs/sorograft-web/pull/71) in [sorograft-labs/sorograft-web](https://github.com/sorograft-labs/sorograft-web)
-4. 💪 Opened PR [#87](https://github.com/sorograft-labs/sorograft/pull/87) in [sorograft-labs/sorograft](https://github.com/sorograft-labs/sorograft)
-5. 🎉 Merged PR [#52](https://github.com/sorocov-labs/sorocov-web/pull/52) in [sorocov-labs/sorocov-web](https://github.com/sorocov-labs/sorocov-web)
-6. 🎉 Merged PR [#72](https://github.com/sorocov-labs/sorocov/pull/72) in [sorocov-labs/sorocov](https://github.com/sorocov-labs/sorocov)
-7. 💪 Opened PR [#52](https://github.com/sorocov-labs/sorocov-web/pull/52) in [sorocov-labs/sorocov-web](https://github.com/sorocov-labs/sorocov-web)
-8. 💪 Opened PR [#72](https://github.com/sorocov-labs/sorocov/pull/72) in [sorocov-labs/sorocov](https://github.com/sorocov-labs/sorocov)
+1. 💪 Opened PR [#93](https://github.com/standing-order-labs/strayauth/pull/93) in [standing-order-labs/strayauth](https://github.com/standing-order-labs/strayauth)
+2. 🎉 Merged PR [#138](https://github.com/soroban-meter-labs/soroban-meter/pull/138) in [soroban-meter-labs/soroban-meter](https://github.com/soroban-meter-labs/soroban-meter)
+3. 🎉 Merged PR [#90](https://github.com/standing-order-labs/signbait/pull/90) in [standing-order-labs/signbait](https://github.com/standing-order-labs/signbait)
+4. 💪 Opened PR [#90](https://github.com/standing-order-labs/signbait/pull/90) in [standing-order-labs/signbait](https://github.com/standing-order-labs/signbait)
+5. 💪 Opened PR [#138](https://github.com/soroban-meter-labs/soroban-meter/pull/138) in [soroban-meter-labs/soroban-meter](https://github.com/soroban-meter-labs/soroban-meter)
+6. 💪 Opened PR [#71](https://github.com/sorograft-labs/sorograft-web/pull/71) in [sorograft-labs/sorograft-web](https://github.com/sorograft-labs/sorograft-web)
+7. 💪 Opened PR [#87](https://github.com/sorograft-labs/sorograft/pull/87) in [sorograft-labs/sorograft](https://github.com/sorograft-labs/sorograft)
+8. 🎉 Merged PR [#52](https://github.com/sorocov-labs/sorocov-web/pull/52) in [sorocov-labs/sorocov-web](https://github.com/sorocov-labs/sorocov-web)
 <!--END_SECTION:activity-->
 
 ---
